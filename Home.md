@@ -1,3 +1,5 @@
 Welcome to the ArduinoClayThrower wiki!
 
-![](https://photos.google.com/search/_tra_/photo/AF1QipMAXMxMdsq5nLD-R5gknOvpHcEMex4OVWJdAWVu)
+<figure class="video_container">
+  <iframe src="https://drive.google.com/file/d/0B6m34D8cFdpMZndKTlBRU0tmczg/preview" frameborder="0" allowfullscreen="true"> </iframe>
+</figure>
